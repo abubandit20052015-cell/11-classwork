@@ -1,0 +1,34 @@
+ul {
+    display: flex;
+    justify-content: space-around;
+}
+
+li {
+    list-style: none;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 90px;
+    font-size: 10x;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.box {
+    padding: 150px;
+    background-color: red;
+    display: flex;
+    justify-content: space-around;
+    font-size: 20px;
+    color: white;
+}
+
+.ul {
+    margin-top: 150px;
+
+}
